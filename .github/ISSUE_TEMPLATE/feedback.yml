@@ -28,7 +28,7 @@ body:
     id: good
     attributes:
       label: よかった所
-      placeholder: 例）片麻岩と結晶片岩のちがいがわかった
+      placeholder: 例）「死亡届」の期限がわかった
     validations:
       required: false
   - type: textarea
